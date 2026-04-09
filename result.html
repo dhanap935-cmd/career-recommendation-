@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+</head>
+<body>
+    <h2>Career Goal: {{goal}}</h2>
+
+    <h3>Your Skills:</h3>
+    <p>{{skills}}</p>
+
+    <h3>Missing Skills:</h3>
+    <ul>
+        {% for skill in missing %}
+        <li>{{skill}}</li>
+        {% endfor %}
+    </ul>
+
+    <h3>Recommendation:</h3>
+    <p>Learn the missing skills 🚀</p>
+</body>
+</html>
